@@ -62,3 +62,4 @@ Set both Input and Output to unity and leave them there for the first week. Lear
 Universal Audio Fairchild 670 is a trademark of Universal Audio, Inc. This page is an independent write-up and is not affiliated with, endorsed by, or sponsored by the vendor. Fairchild is a trademark of its respective owner.
 
 <!-- m:0cd2d3cd8a -->
+
